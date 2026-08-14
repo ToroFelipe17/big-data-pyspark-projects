@@ -1,0 +1,10 @@
+sesion_id,producto_id,producto,categoria,precio,estado,minutos_inactividad
+S001,P005,Smartphone 5G,Telefonia,499990,ABANDONADO,14
+S002,P001,Notebook Gamer,Computacion,899990,ACTIVO,4
+S003,P003,Mouse Gamer,Accesorios,19990,ABANDONADO,11
+S004,P002,Teclado Mecanico,Accesorios,24990,COMPLETADO,0
+S005,P005,Smartphone 5G,Telefonia,499990,ABANDONADO,18
+S006,P004,Monitor 24 pulgadas,Computacion,189990,ABANDONADO,7
+S007,P001,Notebook Gamer,Computacion,899990,ABANDONADO,12
+S008,P003,Mouse Gamer,Accesorios,19990,COMPLETADO,0
+S009,P003,Mouse Gamer,Accesorios,19990,ABANDONADO,15

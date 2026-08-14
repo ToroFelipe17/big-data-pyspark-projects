@@ -1,0 +1,27 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Spark and generated data
+01-sales-inventory-processing/results/
+02-etl-query-optimization/results/
+*.parquet
+*.class
+*.jar
+*.log
+*.tmp
+
+# Local tools and operating systems
+.idea/
+.vscode/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Keep the prepared image folders available without committing images.
+!01-sales-inventory-processing/docs/images/.gitkeep
+!02-etl-query-optimization/docs/images/.gitkeep
