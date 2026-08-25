@@ -25,3 +25,24 @@ Thumbs.db
 # Keep the prepared image folders available without committing images.
 !01-sales-inventory-processing/docs/images/.gitkeep
 !02-etl-query-optimization/docs/images/.gitkeep
+
+# Project 03: local services, downloaded tools and generated UI output
+03-nosql-storage-analytics/.venv/
+03-nosql-storage-analytics/tools/
+03-nosql-storage-analytics/runtime/
+03-nosql-storage-analytics/.streamlit/
+03-nosql-storage-analytics/__pycache__/
+03-nosql-storage-analytics/**/__pycache__/
+03-nosql-storage-analytics/*.log
+03-nosql-storage-analytics/results/*.html
+
+# Project 04: locally downloaded Olist data and generated model exports
+04-nosql-business-intelligence/.venv/
+04-nosql-business-intelligence/data/raw/
+04-nosql-business-intelligence/data/processed/
+04-nosql-business-intelligence/**/__pycache__/
+04-nosql-business-intelligence/*.pbix
+04-nosql-business-intelligence/*.twbx
+04-nosql-business-intelligence/powerbi/*.pbix
+04-nosql-business-intelligence/tableau/*.twbx
+04-nosql-business-intelligence/docs/evidence/archive/
