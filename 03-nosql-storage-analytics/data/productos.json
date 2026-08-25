@@ -1,0 +1,37 @@
+[
+  {
+    "producto_id": "P001",
+    "nombre": "Teléfono Inteligente",
+    "categoria": "Electrónica",
+    "precio_clp": 499990,
+    "stock": 30
+  },
+  {
+    "producto_id": "P002",
+    "nombre": "Notebook Gamer",
+    "categoria": "Computación",
+    "precio_clp": 1199990,
+    "stock": 15
+  },
+  {
+    "producto_id": "P003",
+    "nombre": "Monitor 24 pulgadas",
+    "categoria": "Computación",
+    "precio_clp": 129990,
+    "stock": 42
+  },
+  {
+    "producto_id": "P004",
+    "nombre": "Mouse Gamer",
+    "categoria": "Accesorios",
+    "precio_clp": 34990,
+    "stock": 80
+  },
+  {
+    "producto_id": "P005",
+    "nombre": "Teclado Mecánico",
+    "categoria": "Accesorios",
+    "precio_clp": 69990,
+    "stock": 55
+  }
+]

@@ -1,0 +1,2402 @@
+[
+  {
+    "transaccion_id": "T001",
+    "cliente_id": "001",
+    "producto_id": "P001",
+    "fecha": "2026-07-15T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T002",
+    "cliente_id": "002",
+    "producto_id": "P002",
+    "fecha": "2026-07-20T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 1199990
+  },
+  {
+    "transaccion_id": "T003",
+    "cliente_id": "010",
+    "producto_id": "P003",
+    "fecha": "2026-07-30T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 259980
+  },
+  {
+    "transaccion_id": "T004",
+    "cliente_id": "005",
+    "producto_id": "P001",
+    "fecha": "2026-07-22T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T005",
+    "cliente_id": "003",
+    "producto_id": "P004",
+    "fecha": "2026-07-12T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T006",
+    "cliente_id": "008",
+    "producto_id": "P003",
+    "fecha": "2026-06-17T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T007",
+    "cliente_id": "007",
+    "producto_id": "P001",
+    "fecha": "2026-07-15T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 999980
+  },
+  {
+    "transaccion_id": "T008",
+    "cliente_id": "005",
+    "producto_id": "P004",
+    "fecha": "2026-06-19T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T009",
+    "cliente_id": "001",
+    "producto_id": "P002",
+    "fecha": "2026-06-21T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 1199990
+  },
+  {
+    "transaccion_id": "T010",
+    "cliente_id": "006",
+    "producto_id": "P001",
+    "fecha": "2026-06-05T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T011",
+    "cliente_id": "010",
+    "producto_id": "P004",
+    "fecha": "2026-08-07T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T012",
+    "cliente_id": "004",
+    "producto_id": "P003",
+    "fecha": "2026-07-17T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T013",
+    "cliente_id": "004",
+    "producto_id": "P001",
+    "fecha": "2026-08-10T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T014",
+    "cliente_id": "001",
+    "producto_id": "P004",
+    "fecha": "2026-06-12T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T015",
+    "cliente_id": "004",
+    "producto_id": "P005",
+    "fecha": "2026-06-18T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T016",
+    "cliente_id": "008",
+    "producto_id": "P001",
+    "fecha": "2026-06-28T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T017",
+    "cliente_id": "008",
+    "producto_id": "P005",
+    "fecha": "2026-08-06T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T018",
+    "cliente_id": "004",
+    "producto_id": "P002",
+    "fecha": "2026-06-06T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 1199990
+  },
+  {
+    "transaccion_id": "T019",
+    "cliente_id": "006",
+    "producto_id": "P003",
+    "fecha": "2026-07-04T12:00:00Z",
+    "cantidad": 3,
+    "total_clp": 389970
+  },
+  {
+    "transaccion_id": "T020",
+    "cliente_id": "010",
+    "producto_id": "P002",
+    "fecha": "2026-06-19T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 1199990
+  },
+  {
+    "transaccion_id": "T021",
+    "cliente_id": "007",
+    "producto_id": "P004",
+    "fecha": "2026-06-16T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T022",
+    "cliente_id": "009",
+    "producto_id": "P005",
+    "fecha": "2026-08-15T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T023",
+    "cliente_id": "006",
+    "producto_id": "P004",
+    "fecha": "2026-06-12T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T024",
+    "cliente_id": "006",
+    "producto_id": "P004",
+    "fecha": "2026-06-23T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T025",
+    "cliente_id": "009",
+    "producto_id": "P003",
+    "fecha": "2026-06-24T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T026",
+    "cliente_id": "002",
+    "producto_id": "P004",
+    "fecha": "2026-07-03T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T027",
+    "cliente_id": "003",
+    "producto_id": "P003",
+    "fecha": "2026-06-16T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T028",
+    "cliente_id": "001",
+    "producto_id": "P001",
+    "fecha": "2026-08-08T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T029",
+    "cliente_id": "005",
+    "producto_id": "P003",
+    "fecha": "2026-07-06T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T030",
+    "cliente_id": "008",
+    "producto_id": "P001",
+    "fecha": "2026-08-04T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T031",
+    "cliente_id": "002",
+    "producto_id": "P004",
+    "fecha": "2026-07-02T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T032",
+    "cliente_id": "009",
+    "producto_id": "P002",
+    "fecha": "2026-07-19T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 1199990
+  },
+  {
+    "transaccion_id": "T033",
+    "cliente_id": "006",
+    "producto_id": "P005",
+    "fecha": "2026-08-10T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 139980
+  },
+  {
+    "transaccion_id": "T034",
+    "cliente_id": "006",
+    "producto_id": "P004",
+    "fecha": "2026-07-13T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T035",
+    "cliente_id": "001",
+    "producto_id": "P003",
+    "fecha": "2026-06-25T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 259980
+  },
+  {
+    "transaccion_id": "T036",
+    "cliente_id": "006",
+    "producto_id": "P005",
+    "fecha": "2026-06-09T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T037",
+    "cliente_id": "001",
+    "producto_id": "P003",
+    "fecha": "2026-06-10T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T038",
+    "cliente_id": "001",
+    "producto_id": "P003",
+    "fecha": "2026-07-21T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 259980
+  },
+  {
+    "transaccion_id": "T039",
+    "cliente_id": "009",
+    "producto_id": "P005",
+    "fecha": "2026-07-21T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T040",
+    "cliente_id": "001",
+    "producto_id": "P005",
+    "fecha": "2026-07-17T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T041",
+    "cliente_id": "001",
+    "producto_id": "P005",
+    "fecha": "2026-06-23T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T042",
+    "cliente_id": "001",
+    "producto_id": "P005",
+    "fecha": "2026-06-08T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T043",
+    "cliente_id": "005",
+    "producto_id": "P004",
+    "fecha": "2026-08-06T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T044",
+    "cliente_id": "001",
+    "producto_id": "P003",
+    "fecha": "2026-07-19T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 259980
+  },
+  {
+    "transaccion_id": "T045",
+    "cliente_id": "008",
+    "producto_id": "P005",
+    "fecha": "2026-06-25T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T046",
+    "cliente_id": "008",
+    "producto_id": "P001",
+    "fecha": "2026-07-24T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T047",
+    "cliente_id": "008",
+    "producto_id": "P004",
+    "fecha": "2026-07-10T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 69980
+  },
+  {
+    "transaccion_id": "T048",
+    "cliente_id": "007",
+    "producto_id": "P003",
+    "fecha": "2026-07-13T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T049",
+    "cliente_id": "007",
+    "producto_id": "P005",
+    "fecha": "2026-07-17T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T050",
+    "cliente_id": "009",
+    "producto_id": "P002",
+    "fecha": "2026-07-23T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 1199990
+  },
+  {
+    "transaccion_id": "T051",
+    "cliente_id": "004",
+    "producto_id": "P005",
+    "fecha": "2026-06-18T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T052",
+    "cliente_id": "010",
+    "producto_id": "P004",
+    "fecha": "2026-07-03T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 69980
+  },
+  {
+    "transaccion_id": "T053",
+    "cliente_id": "006",
+    "producto_id": "P003",
+    "fecha": "2026-08-03T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T054",
+    "cliente_id": "010",
+    "producto_id": "P003",
+    "fecha": "2026-06-25T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T055",
+    "cliente_id": "001",
+    "producto_id": "P004",
+    "fecha": "2026-07-12T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T056",
+    "cliente_id": "009",
+    "producto_id": "P005",
+    "fecha": "2026-06-28T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T057",
+    "cliente_id": "003",
+    "producto_id": "P004",
+    "fecha": "2026-06-30T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 69980
+  },
+  {
+    "transaccion_id": "T058",
+    "cliente_id": "005",
+    "producto_id": "P002",
+    "fecha": "2026-07-27T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 2399980
+  },
+  {
+    "transaccion_id": "T059",
+    "cliente_id": "002",
+    "producto_id": "P003",
+    "fecha": "2026-07-27T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T060",
+    "cliente_id": "007",
+    "producto_id": "P005",
+    "fecha": "2026-07-19T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T061",
+    "cliente_id": "003",
+    "producto_id": "P004",
+    "fecha": "2026-06-10T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T062",
+    "cliente_id": "003",
+    "producto_id": "P003",
+    "fecha": "2026-07-19T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T063",
+    "cliente_id": "002",
+    "producto_id": "P005",
+    "fecha": "2026-07-22T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T064",
+    "cliente_id": "005",
+    "producto_id": "P003",
+    "fecha": "2026-06-24T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 259980
+  },
+  {
+    "transaccion_id": "T065",
+    "cliente_id": "001",
+    "producto_id": "P005",
+    "fecha": "2026-08-11T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T066",
+    "cliente_id": "007",
+    "producto_id": "P003",
+    "fecha": "2026-07-20T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T067",
+    "cliente_id": "004",
+    "producto_id": "P002",
+    "fecha": "2026-06-30T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 2399980
+  },
+  {
+    "transaccion_id": "T068",
+    "cliente_id": "008",
+    "producto_id": "P004",
+    "fecha": "2026-08-04T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 69980
+  },
+  {
+    "transaccion_id": "T069",
+    "cliente_id": "003",
+    "producto_id": "P004",
+    "fecha": "2026-07-04T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T070",
+    "cliente_id": "006",
+    "producto_id": "P005",
+    "fecha": "2026-06-20T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T071",
+    "cliente_id": "004",
+    "producto_id": "P003",
+    "fecha": "2026-07-04T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T072",
+    "cliente_id": "007",
+    "producto_id": "P005",
+    "fecha": "2026-06-09T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 139980
+  },
+  {
+    "transaccion_id": "T073",
+    "cliente_id": "007",
+    "producto_id": "P004",
+    "fecha": "2026-07-19T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T074",
+    "cliente_id": "005",
+    "producto_id": "P003",
+    "fecha": "2026-08-12T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T075",
+    "cliente_id": "005",
+    "producto_id": "P001",
+    "fecha": "2026-08-02T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T076",
+    "cliente_id": "003",
+    "producto_id": "P005",
+    "fecha": "2026-06-05T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 139980
+  },
+  {
+    "transaccion_id": "T077",
+    "cliente_id": "003",
+    "producto_id": "P003",
+    "fecha": "2026-06-18T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T078",
+    "cliente_id": "006",
+    "producto_id": "P001",
+    "fecha": "2026-08-02T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T079",
+    "cliente_id": "004",
+    "producto_id": "P004",
+    "fecha": "2026-06-01T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T080",
+    "cliente_id": "010",
+    "producto_id": "P004",
+    "fecha": "2026-07-12T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T081",
+    "cliente_id": "002",
+    "producto_id": "P004",
+    "fecha": "2026-06-20T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T082",
+    "cliente_id": "002",
+    "producto_id": "P003",
+    "fecha": "2026-07-01T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 259980
+  },
+  {
+    "transaccion_id": "T083",
+    "cliente_id": "001",
+    "producto_id": "P001",
+    "fecha": "2026-07-26T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T084",
+    "cliente_id": "002",
+    "producto_id": "P001",
+    "fecha": "2026-07-12T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T085",
+    "cliente_id": "006",
+    "producto_id": "P003",
+    "fecha": "2026-07-07T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T086",
+    "cliente_id": "010",
+    "producto_id": "P004",
+    "fecha": "2026-08-10T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 69980
+  },
+  {
+    "transaccion_id": "T087",
+    "cliente_id": "009",
+    "producto_id": "P003",
+    "fecha": "2026-06-08T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 259980
+  },
+  {
+    "transaccion_id": "T088",
+    "cliente_id": "006",
+    "producto_id": "P004",
+    "fecha": "2026-06-14T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T089",
+    "cliente_id": "006",
+    "producto_id": "P003",
+    "fecha": "2026-07-22T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 259980
+  },
+  {
+    "transaccion_id": "T090",
+    "cliente_id": "004",
+    "producto_id": "P004",
+    "fecha": "2026-06-30T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T091",
+    "cliente_id": "008",
+    "producto_id": "P005",
+    "fecha": "2026-07-10T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T092",
+    "cliente_id": "005",
+    "producto_id": "P004",
+    "fecha": "2026-07-13T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 69980
+  },
+  {
+    "transaccion_id": "T093",
+    "cliente_id": "006",
+    "producto_id": "P004",
+    "fecha": "2026-07-21T12:00:00Z",
+    "cantidad": 3,
+    "total_clp": 104970
+  },
+  {
+    "transaccion_id": "T094",
+    "cliente_id": "010",
+    "producto_id": "P004",
+    "fecha": "2026-08-09T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T095",
+    "cliente_id": "010",
+    "producto_id": "P004",
+    "fecha": "2026-07-10T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T096",
+    "cliente_id": "006",
+    "producto_id": "P002",
+    "fecha": "2026-07-12T12:00:00Z",
+    "cantidad": 3,
+    "total_clp": 3599970
+  },
+  {
+    "transaccion_id": "T097",
+    "cliente_id": "009",
+    "producto_id": "P003",
+    "fecha": "2026-08-15T12:00:00Z",
+    "cantidad": 3,
+    "total_clp": 389970
+  },
+  {
+    "transaccion_id": "T098",
+    "cliente_id": "001",
+    "producto_id": "P003",
+    "fecha": "2026-06-12T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T099",
+    "cliente_id": "003",
+    "producto_id": "P005",
+    "fecha": "2026-06-02T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T100",
+    "cliente_id": "007",
+    "producto_id": "P004",
+    "fecha": "2026-07-02T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 69980
+  },
+  {
+    "transaccion_id": "T101",
+    "cliente_id": "005",
+    "producto_id": "P003",
+    "fecha": "2026-07-21T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T102",
+    "cliente_id": "002",
+    "producto_id": "P004",
+    "fecha": "2026-07-26T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T103",
+    "cliente_id": "009",
+    "producto_id": "P001",
+    "fecha": "2026-06-09T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T104",
+    "cliente_id": "009",
+    "producto_id": "P003",
+    "fecha": "2026-07-28T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T105",
+    "cliente_id": "003",
+    "producto_id": "P005",
+    "fecha": "2026-07-29T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T106",
+    "cliente_id": "009",
+    "producto_id": "P004",
+    "fecha": "2026-06-05T12:00:00Z",
+    "cantidad": 3,
+    "total_clp": 104970
+  },
+  {
+    "transaccion_id": "T107",
+    "cliente_id": "009",
+    "producto_id": "P002",
+    "fecha": "2026-07-14T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 1199990
+  },
+  {
+    "transaccion_id": "T108",
+    "cliente_id": "001",
+    "producto_id": "P004",
+    "fecha": "2026-06-30T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T109",
+    "cliente_id": "004",
+    "producto_id": "P005",
+    "fecha": "2026-06-07T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T110",
+    "cliente_id": "008",
+    "producto_id": "P003",
+    "fecha": "2026-07-27T12:00:00Z",
+    "cantidad": 3,
+    "total_clp": 389970
+  },
+  {
+    "transaccion_id": "T111",
+    "cliente_id": "006",
+    "producto_id": "P005",
+    "fecha": "2026-08-05T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T112",
+    "cliente_id": "007",
+    "producto_id": "P001",
+    "fecha": "2026-06-30T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 999980
+  },
+  {
+    "transaccion_id": "T113",
+    "cliente_id": "005",
+    "producto_id": "P005",
+    "fecha": "2026-06-02T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 139980
+  },
+  {
+    "transaccion_id": "T114",
+    "cliente_id": "005",
+    "producto_id": "P004",
+    "fecha": "2026-08-01T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T115",
+    "cliente_id": "001",
+    "producto_id": "P001",
+    "fecha": "2026-07-27T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T116",
+    "cliente_id": "004",
+    "producto_id": "P004",
+    "fecha": "2026-08-02T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T117",
+    "cliente_id": "005",
+    "producto_id": "P004",
+    "fecha": "2026-06-18T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T118",
+    "cliente_id": "010",
+    "producto_id": "P005",
+    "fecha": "2026-06-11T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T119",
+    "cliente_id": "005",
+    "producto_id": "P002",
+    "fecha": "2026-07-15T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 1199990
+  },
+  {
+    "transaccion_id": "T120",
+    "cliente_id": "003",
+    "producto_id": "P003",
+    "fecha": "2026-07-23T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T121",
+    "cliente_id": "009",
+    "producto_id": "P004",
+    "fecha": "2026-07-07T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T122",
+    "cliente_id": "001",
+    "producto_id": "P003",
+    "fecha": "2026-08-02T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T123",
+    "cliente_id": "004",
+    "producto_id": "P003",
+    "fecha": "2026-08-08T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T124",
+    "cliente_id": "007",
+    "producto_id": "P004",
+    "fecha": "2026-07-24T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 69980
+  },
+  {
+    "transaccion_id": "T125",
+    "cliente_id": "004",
+    "producto_id": "P003",
+    "fecha": "2026-07-12T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T126",
+    "cliente_id": "002",
+    "producto_id": "P003",
+    "fecha": "2026-08-12T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T127",
+    "cliente_id": "008",
+    "producto_id": "P003",
+    "fecha": "2026-06-23T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T128",
+    "cliente_id": "009",
+    "producto_id": "P005",
+    "fecha": "2026-06-23T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T129",
+    "cliente_id": "009",
+    "producto_id": "P005",
+    "fecha": "2026-07-24T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T130",
+    "cliente_id": "007",
+    "producto_id": "P001",
+    "fecha": "2026-08-10T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 999980
+  },
+  {
+    "transaccion_id": "T131",
+    "cliente_id": "007",
+    "producto_id": "P003",
+    "fecha": "2026-07-28T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T132",
+    "cliente_id": "002",
+    "producto_id": "P005",
+    "fecha": "2026-07-20T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 139980
+  },
+  {
+    "transaccion_id": "T133",
+    "cliente_id": "007",
+    "producto_id": "P001",
+    "fecha": "2026-07-26T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T134",
+    "cliente_id": "005",
+    "producto_id": "P004",
+    "fecha": "2026-07-02T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T135",
+    "cliente_id": "001",
+    "producto_id": "P003",
+    "fecha": "2026-07-14T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T136",
+    "cliente_id": "007",
+    "producto_id": "P004",
+    "fecha": "2026-06-23T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T137",
+    "cliente_id": "002",
+    "producto_id": "P003",
+    "fecha": "2026-07-17T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T138",
+    "cliente_id": "007",
+    "producto_id": "P002",
+    "fecha": "2026-07-10T12:00:00Z",
+    "cantidad": 3,
+    "total_clp": 3599970
+  },
+  {
+    "transaccion_id": "T139",
+    "cliente_id": "001",
+    "producto_id": "P003",
+    "fecha": "2026-08-01T12:00:00Z",
+    "cantidad": 3,
+    "total_clp": 389970
+  },
+  {
+    "transaccion_id": "T140",
+    "cliente_id": "001",
+    "producto_id": "P001",
+    "fecha": "2026-06-03T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 999980
+  },
+  {
+    "transaccion_id": "T141",
+    "cliente_id": "010",
+    "producto_id": "P005",
+    "fecha": "2026-06-29T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T142",
+    "cliente_id": "002",
+    "producto_id": "P005",
+    "fecha": "2026-08-15T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T143",
+    "cliente_id": "008",
+    "producto_id": "P001",
+    "fecha": "2026-06-15T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 999980
+  },
+  {
+    "transaccion_id": "T144",
+    "cliente_id": "009",
+    "producto_id": "P001",
+    "fecha": "2026-06-12T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 999980
+  },
+  {
+    "transaccion_id": "T145",
+    "cliente_id": "008",
+    "producto_id": "P002",
+    "fecha": "2026-08-12T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 1199990
+  },
+  {
+    "transaccion_id": "T146",
+    "cliente_id": "003",
+    "producto_id": "P004",
+    "fecha": "2026-06-07T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T147",
+    "cliente_id": "004",
+    "producto_id": "P004",
+    "fecha": "2026-07-12T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 69980
+  },
+  {
+    "transaccion_id": "T148",
+    "cliente_id": "005",
+    "producto_id": "P004",
+    "fecha": "2026-08-13T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T149",
+    "cliente_id": "006",
+    "producto_id": "P003",
+    "fecha": "2026-07-24T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T150",
+    "cliente_id": "009",
+    "producto_id": "P004",
+    "fecha": "2026-06-10T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T151",
+    "cliente_id": "002",
+    "producto_id": "P001",
+    "fecha": "2026-06-19T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 999980
+  },
+  {
+    "transaccion_id": "T152",
+    "cliente_id": "010",
+    "producto_id": "P003",
+    "fecha": "2026-08-03T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T153",
+    "cliente_id": "010",
+    "producto_id": "P003",
+    "fecha": "2026-06-23T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T154",
+    "cliente_id": "001",
+    "producto_id": "P005",
+    "fecha": "2026-06-28T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T155",
+    "cliente_id": "008",
+    "producto_id": "P001",
+    "fecha": "2026-08-15T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T156",
+    "cliente_id": "007",
+    "producto_id": "P004",
+    "fecha": "2026-06-25T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T157",
+    "cliente_id": "001",
+    "producto_id": "P001",
+    "fecha": "2026-06-16T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T158",
+    "cliente_id": "010",
+    "producto_id": "P004",
+    "fecha": "2026-07-14T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T159",
+    "cliente_id": "008",
+    "producto_id": "P003",
+    "fecha": "2026-07-17T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 259980
+  },
+  {
+    "transaccion_id": "T160",
+    "cliente_id": "004",
+    "producto_id": "P001",
+    "fecha": "2026-06-11T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T161",
+    "cliente_id": "003",
+    "producto_id": "P003",
+    "fecha": "2026-08-14T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T162",
+    "cliente_id": "006",
+    "producto_id": "P004",
+    "fecha": "2026-07-31T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T163",
+    "cliente_id": "006",
+    "producto_id": "P005",
+    "fecha": "2026-07-02T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T164",
+    "cliente_id": "004",
+    "producto_id": "P004",
+    "fecha": "2026-06-18T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T165",
+    "cliente_id": "009",
+    "producto_id": "P001",
+    "fecha": "2026-06-01T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T166",
+    "cliente_id": "009",
+    "producto_id": "P003",
+    "fecha": "2026-07-16T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T167",
+    "cliente_id": "003",
+    "producto_id": "P005",
+    "fecha": "2026-08-13T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T168",
+    "cliente_id": "010",
+    "producto_id": "P002",
+    "fecha": "2026-08-10T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 1199990
+  },
+  {
+    "transaccion_id": "T169",
+    "cliente_id": "006",
+    "producto_id": "P003",
+    "fecha": "2026-06-18T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 259980
+  },
+  {
+    "transaccion_id": "T170",
+    "cliente_id": "009",
+    "producto_id": "P004",
+    "fecha": "2026-06-10T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T171",
+    "cliente_id": "002",
+    "producto_id": "P003",
+    "fecha": "2026-06-09T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T172",
+    "cliente_id": "004",
+    "producto_id": "P004",
+    "fecha": "2026-07-14T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T173",
+    "cliente_id": "010",
+    "producto_id": "P001",
+    "fecha": "2026-06-14T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T174",
+    "cliente_id": "002",
+    "producto_id": "P005",
+    "fecha": "2026-06-03T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T175",
+    "cliente_id": "009",
+    "producto_id": "P005",
+    "fecha": "2026-07-11T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 139980
+  },
+  {
+    "transaccion_id": "T176",
+    "cliente_id": "010",
+    "producto_id": "P002",
+    "fecha": "2026-06-22T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 1199990
+  },
+  {
+    "transaccion_id": "T177",
+    "cliente_id": "001",
+    "producto_id": "P004",
+    "fecha": "2026-08-08T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 69980
+  },
+  {
+    "transaccion_id": "T178",
+    "cliente_id": "001",
+    "producto_id": "P005",
+    "fecha": "2026-07-28T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T179",
+    "cliente_id": "001",
+    "producto_id": "P005",
+    "fecha": "2026-06-26T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T180",
+    "cliente_id": "007",
+    "producto_id": "P005",
+    "fecha": "2026-07-17T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T181",
+    "cliente_id": "003",
+    "producto_id": "P003",
+    "fecha": "2026-06-06T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T182",
+    "cliente_id": "003",
+    "producto_id": "P004",
+    "fecha": "2026-07-01T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T183",
+    "cliente_id": "003",
+    "producto_id": "P003",
+    "fecha": "2026-06-07T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T184",
+    "cliente_id": "001",
+    "producto_id": "P001",
+    "fecha": "2026-07-28T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T185",
+    "cliente_id": "006",
+    "producto_id": "P005",
+    "fecha": "2026-07-04T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T186",
+    "cliente_id": "004",
+    "producto_id": "P005",
+    "fecha": "2026-07-16T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 139980
+  },
+  {
+    "transaccion_id": "T187",
+    "cliente_id": "004",
+    "producto_id": "P003",
+    "fecha": "2026-06-05T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T188",
+    "cliente_id": "009",
+    "producto_id": "P003",
+    "fecha": "2026-06-20T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T189",
+    "cliente_id": "008",
+    "producto_id": "P004",
+    "fecha": "2026-06-12T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T190",
+    "cliente_id": "008",
+    "producto_id": "P002",
+    "fecha": "2026-06-28T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 1199990
+  },
+  {
+    "transaccion_id": "T191",
+    "cliente_id": "002",
+    "producto_id": "P004",
+    "fecha": "2026-08-06T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 69980
+  },
+  {
+    "transaccion_id": "T192",
+    "cliente_id": "010",
+    "producto_id": "P002",
+    "fecha": "2026-08-07T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 1199990
+  },
+  {
+    "transaccion_id": "T193",
+    "cliente_id": "004",
+    "producto_id": "P004",
+    "fecha": "2026-07-30T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T194",
+    "cliente_id": "001",
+    "producto_id": "P004",
+    "fecha": "2026-08-06T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T195",
+    "cliente_id": "004",
+    "producto_id": "P003",
+    "fecha": "2026-07-27T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T196",
+    "cliente_id": "008",
+    "producto_id": "P004",
+    "fecha": "2026-06-08T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 69980
+  },
+  {
+    "transaccion_id": "T197",
+    "cliente_id": "009",
+    "producto_id": "P001",
+    "fecha": "2026-06-08T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 999980
+  },
+  {
+    "transaccion_id": "T198",
+    "cliente_id": "001",
+    "producto_id": "P003",
+    "fecha": "2026-06-25T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T199",
+    "cliente_id": "004",
+    "producto_id": "P002",
+    "fecha": "2026-07-01T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 1199990
+  },
+  {
+    "transaccion_id": "T200",
+    "cliente_id": "010",
+    "producto_id": "P004",
+    "fecha": "2026-06-20T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 69980
+  },
+  {
+    "transaccion_id": "T201",
+    "cliente_id": "003",
+    "producto_id": "P005",
+    "fecha": "2026-06-04T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 139980
+  },
+  {
+    "transaccion_id": "T202",
+    "cliente_id": "006",
+    "producto_id": "P003",
+    "fecha": "2026-07-23T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T203",
+    "cliente_id": "001",
+    "producto_id": "P005",
+    "fecha": "2026-06-09T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T204",
+    "cliente_id": "003",
+    "producto_id": "P005",
+    "fecha": "2026-07-29T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T205",
+    "cliente_id": "004",
+    "producto_id": "P005",
+    "fecha": "2026-08-13T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T206",
+    "cliente_id": "006",
+    "producto_id": "P003",
+    "fecha": "2026-07-14T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T207",
+    "cliente_id": "007",
+    "producto_id": "P003",
+    "fecha": "2026-06-26T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T208",
+    "cliente_id": "008",
+    "producto_id": "P003",
+    "fecha": "2026-07-15T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T209",
+    "cliente_id": "002",
+    "producto_id": "P004",
+    "fecha": "2026-06-16T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T210",
+    "cliente_id": "009",
+    "producto_id": "P004",
+    "fecha": "2026-06-20T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T211",
+    "cliente_id": "007",
+    "producto_id": "P001",
+    "fecha": "2026-07-20T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 999980
+  },
+  {
+    "transaccion_id": "T212",
+    "cliente_id": "009",
+    "producto_id": "P001",
+    "fecha": "2026-07-13T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T213",
+    "cliente_id": "005",
+    "producto_id": "P003",
+    "fecha": "2026-06-23T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 259980
+  },
+  {
+    "transaccion_id": "T214",
+    "cliente_id": "009",
+    "producto_id": "P001",
+    "fecha": "2026-07-30T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T215",
+    "cliente_id": "001",
+    "producto_id": "P005",
+    "fecha": "2026-08-14T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T216",
+    "cliente_id": "002",
+    "producto_id": "P001",
+    "fecha": "2026-06-28T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T217",
+    "cliente_id": "003",
+    "producto_id": "P005",
+    "fecha": "2026-07-29T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T218",
+    "cliente_id": "008",
+    "producto_id": "P001",
+    "fecha": "2026-07-17T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T219",
+    "cliente_id": "008",
+    "producto_id": "P001",
+    "fecha": "2026-06-27T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T220",
+    "cliente_id": "005",
+    "producto_id": "P001",
+    "fecha": "2026-07-25T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T221",
+    "cliente_id": "006",
+    "producto_id": "P004",
+    "fecha": "2026-06-03T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T222",
+    "cliente_id": "007",
+    "producto_id": "P001",
+    "fecha": "2026-06-27T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T223",
+    "cliente_id": "009",
+    "producto_id": "P004",
+    "fecha": "2026-08-05T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T224",
+    "cliente_id": "001",
+    "producto_id": "P002",
+    "fecha": "2026-07-07T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 1199990
+  },
+  {
+    "transaccion_id": "T225",
+    "cliente_id": "007",
+    "producto_id": "P002",
+    "fecha": "2026-06-04T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 1199990
+  },
+  {
+    "transaccion_id": "T226",
+    "cliente_id": "006",
+    "producto_id": "P003",
+    "fecha": "2026-06-03T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T227",
+    "cliente_id": "007",
+    "producto_id": "P004",
+    "fecha": "2026-06-09T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 69980
+  },
+  {
+    "transaccion_id": "T228",
+    "cliente_id": "004",
+    "producto_id": "P004",
+    "fecha": "2026-08-01T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T229",
+    "cliente_id": "008",
+    "producto_id": "P001",
+    "fecha": "2026-06-20T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T230",
+    "cliente_id": "005",
+    "producto_id": "P004",
+    "fecha": "2026-07-19T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T231",
+    "cliente_id": "010",
+    "producto_id": "P001",
+    "fecha": "2026-07-27T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T232",
+    "cliente_id": "001",
+    "producto_id": "P002",
+    "fecha": "2026-07-19T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 1199990
+  },
+  {
+    "transaccion_id": "T233",
+    "cliente_id": "004",
+    "producto_id": "P003",
+    "fecha": "2026-06-28T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T234",
+    "cliente_id": "007",
+    "producto_id": "P005",
+    "fecha": "2026-07-10T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 139980
+  },
+  {
+    "transaccion_id": "T235",
+    "cliente_id": "009",
+    "producto_id": "P002",
+    "fecha": "2026-07-17T12:00:00Z",
+    "cantidad": 3,
+    "total_clp": 3599970
+  },
+  {
+    "transaccion_id": "T236",
+    "cliente_id": "010",
+    "producto_id": "P003",
+    "fecha": "2026-06-16T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T237",
+    "cliente_id": "001",
+    "producto_id": "P002",
+    "fecha": "2026-06-23T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 1199990
+  },
+  {
+    "transaccion_id": "T238",
+    "cliente_id": "008",
+    "producto_id": "P004",
+    "fecha": "2026-07-30T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T239",
+    "cliente_id": "006",
+    "producto_id": "P004",
+    "fecha": "2026-08-10T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T240",
+    "cliente_id": "010",
+    "producto_id": "P004",
+    "fecha": "2026-07-06T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 69980
+  },
+  {
+    "transaccion_id": "T241",
+    "cliente_id": "005",
+    "producto_id": "P005",
+    "fecha": "2026-06-26T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T242",
+    "cliente_id": "001",
+    "producto_id": "P005",
+    "fecha": "2026-08-12T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T243",
+    "cliente_id": "010",
+    "producto_id": "P005",
+    "fecha": "2026-07-06T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T244",
+    "cliente_id": "005",
+    "producto_id": "P001",
+    "fecha": "2026-08-07T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T245",
+    "cliente_id": "010",
+    "producto_id": "P003",
+    "fecha": "2026-07-04T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T246",
+    "cliente_id": "007",
+    "producto_id": "P002",
+    "fecha": "2026-08-10T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 1199990
+  },
+  {
+    "transaccion_id": "T247",
+    "cliente_id": "003",
+    "producto_id": "P003",
+    "fecha": "2026-06-10T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T248",
+    "cliente_id": "009",
+    "producto_id": "P001",
+    "fecha": "2026-06-03T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T249",
+    "cliente_id": "001",
+    "producto_id": "P005",
+    "fecha": "2026-07-04T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 139980
+  },
+  {
+    "transaccion_id": "T250",
+    "cliente_id": "010",
+    "producto_id": "P004",
+    "fecha": "2026-06-11T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T251",
+    "cliente_id": "006",
+    "producto_id": "P001",
+    "fecha": "2026-08-10T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T252",
+    "cliente_id": "002",
+    "producto_id": "P003",
+    "fecha": "2026-08-09T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T253",
+    "cliente_id": "006",
+    "producto_id": "P005",
+    "fecha": "2026-06-03T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T254",
+    "cliente_id": "005",
+    "producto_id": "P003",
+    "fecha": "2026-07-13T12:00:00Z",
+    "cantidad": 3,
+    "total_clp": 389970
+  },
+  {
+    "transaccion_id": "T255",
+    "cliente_id": "009",
+    "producto_id": "P004",
+    "fecha": "2026-07-30T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T256",
+    "cliente_id": "007",
+    "producto_id": "P004",
+    "fecha": "2026-06-30T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 69980
+  },
+  {
+    "transaccion_id": "T257",
+    "cliente_id": "002",
+    "producto_id": "P004",
+    "fecha": "2026-07-03T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T258",
+    "cliente_id": "003",
+    "producto_id": "P002",
+    "fecha": "2026-08-04T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 1199990
+  },
+  {
+    "transaccion_id": "T259",
+    "cliente_id": "008",
+    "producto_id": "P001",
+    "fecha": "2026-06-17T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T260",
+    "cliente_id": "010",
+    "producto_id": "P003",
+    "fecha": "2026-07-29T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T261",
+    "cliente_id": "006",
+    "producto_id": "P005",
+    "fecha": "2026-07-21T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T262",
+    "cliente_id": "001",
+    "producto_id": "P001",
+    "fecha": "2026-07-11T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T263",
+    "cliente_id": "009",
+    "producto_id": "P005",
+    "fecha": "2026-08-08T12:00:00Z",
+    "cantidad": 3,
+    "total_clp": 209970
+  },
+  {
+    "transaccion_id": "T264",
+    "cliente_id": "008",
+    "producto_id": "P003",
+    "fecha": "2026-06-20T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T265",
+    "cliente_id": "008",
+    "producto_id": "P005",
+    "fecha": "2026-07-17T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T266",
+    "cliente_id": "002",
+    "producto_id": "P001",
+    "fecha": "2026-08-02T12:00:00Z",
+    "cantidad": 3,
+    "total_clp": 1499970
+  },
+  {
+    "transaccion_id": "T267",
+    "cliente_id": "007",
+    "producto_id": "P004",
+    "fecha": "2026-06-08T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T268",
+    "cliente_id": "001",
+    "producto_id": "P004",
+    "fecha": "2026-07-25T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T269",
+    "cliente_id": "009",
+    "producto_id": "P001",
+    "fecha": "2026-07-23T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T270",
+    "cliente_id": "002",
+    "producto_id": "P001",
+    "fecha": "2026-06-11T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T271",
+    "cliente_id": "007",
+    "producto_id": "P004",
+    "fecha": "2026-08-14T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 69980
+  },
+  {
+    "transaccion_id": "T272",
+    "cliente_id": "009",
+    "producto_id": "P003",
+    "fecha": "2026-07-23T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T273",
+    "cliente_id": "002",
+    "producto_id": "P004",
+    "fecha": "2026-08-04T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T274",
+    "cliente_id": "008",
+    "producto_id": "P004",
+    "fecha": "2026-06-25T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 69980
+  },
+  {
+    "transaccion_id": "T275",
+    "cliente_id": "007",
+    "producto_id": "P001",
+    "fecha": "2026-07-15T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T276",
+    "cliente_id": "005",
+    "producto_id": "P001",
+    "fecha": "2026-07-31T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T277",
+    "cliente_id": "002",
+    "producto_id": "P003",
+    "fecha": "2026-06-27T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T278",
+    "cliente_id": "010",
+    "producto_id": "P005",
+    "fecha": "2026-06-30T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T279",
+    "cliente_id": "006",
+    "producto_id": "P005",
+    "fecha": "2026-07-03T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T280",
+    "cliente_id": "004",
+    "producto_id": "P003",
+    "fecha": "2026-08-09T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 259980
+  },
+  {
+    "transaccion_id": "T281",
+    "cliente_id": "004",
+    "producto_id": "P001",
+    "fecha": "2026-08-02T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T282",
+    "cliente_id": "008",
+    "producto_id": "P004",
+    "fecha": "2026-07-13T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T283",
+    "cliente_id": "006",
+    "producto_id": "P005",
+    "fecha": "2026-06-19T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T284",
+    "cliente_id": "010",
+    "producto_id": "P001",
+    "fecha": "2026-06-02T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T285",
+    "cliente_id": "005",
+    "producto_id": "P005",
+    "fecha": "2026-06-04T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 139980
+  },
+  {
+    "transaccion_id": "T286",
+    "cliente_id": "002",
+    "producto_id": "P003",
+    "fecha": "2026-07-27T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T287",
+    "cliente_id": "010",
+    "producto_id": "P003",
+    "fecha": "2026-07-16T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 259980
+  },
+  {
+    "transaccion_id": "T288",
+    "cliente_id": "009",
+    "producto_id": "P003",
+    "fecha": "2026-06-20T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T289",
+    "cliente_id": "007",
+    "producto_id": "P004",
+    "fecha": "2026-07-15T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T290",
+    "cliente_id": "006",
+    "producto_id": "P005",
+    "fecha": "2026-08-10T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T291",
+    "cliente_id": "006",
+    "producto_id": "P003",
+    "fecha": "2026-06-22T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 259980
+  },
+  {
+    "transaccion_id": "T292",
+    "cliente_id": "007",
+    "producto_id": "P004",
+    "fecha": "2026-07-21T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 34990
+  },
+  {
+    "transaccion_id": "T293",
+    "cliente_id": "001",
+    "producto_id": "P005",
+    "fecha": "2026-06-02T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 139980
+  },
+  {
+    "transaccion_id": "T294",
+    "cliente_id": "004",
+    "producto_id": "P003",
+    "fecha": "2026-06-15T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T295",
+    "cliente_id": "005",
+    "producto_id": "P005",
+    "fecha": "2026-07-05T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 69990
+  },
+  {
+    "transaccion_id": "T296",
+    "cliente_id": "009",
+    "producto_id": "P004",
+    "fecha": "2026-07-03T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 69980
+  },
+  {
+    "transaccion_id": "T297",
+    "cliente_id": "005",
+    "producto_id": "P003",
+    "fecha": "2026-06-29T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 129990
+  },
+  {
+    "transaccion_id": "T298",
+    "cliente_id": "006",
+    "producto_id": "P001",
+    "fecha": "2026-06-14T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  },
+  {
+    "transaccion_id": "T299",
+    "cliente_id": "008",
+    "producto_id": "P003",
+    "fecha": "2026-07-22T12:00:00Z",
+    "cantidad": 2,
+    "total_clp": 259980
+  },
+  {
+    "transaccion_id": "T300",
+    "cliente_id": "006",
+    "producto_id": "P001",
+    "fecha": "2026-06-26T12:00:00Z",
+    "cantidad": 1,
+    "total_clp": 499990
+  }
+]

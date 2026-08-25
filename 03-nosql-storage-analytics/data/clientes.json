@@ -1,0 +1,111 @@
+[
+  {
+    "cliente_id": "001",
+    "nombre": "Ana Ruiz",
+    "edad": 32,
+    "email": "ana.ruiz@email.com",
+    "historial_compras": [
+      "P001",
+      "P003",
+      "P005"
+    ],
+    "preferencias": {
+      "canal": "web",
+      "categoria_favorita": "Electrónica"
+    }
+  },
+  {
+    "cliente_id": "002",
+    "nombre": "Carlos López",
+    "edad": 45,
+    "email": "carlos.lopez@email.com",
+    "historial_compras": [
+      "P002",
+      "P004"
+    ],
+    "preferencias": {
+      "canal": "tienda",
+      "categoria_favorita": "Computación"
+    }
+  },
+  {
+    "cliente_id": "003",
+    "nombre": "Valentina Soto",
+    "edad": 29,
+    "email": "valentina.soto@example.com",
+    "historial_compras": [
+      "P003",
+      "P005"
+    ]
+  },
+  {
+    "cliente_id": "004",
+    "nombre": "Diego Morales",
+    "edad": 38,
+    "email": "diego.morales@example.com",
+    "historial_compras": [
+      "P001",
+      "P004"
+    ]
+  },
+  {
+    "cliente_id": "005",
+    "nombre": "Camila Rojas",
+    "edad": 34,
+    "email": "camila.rojas@example.com",
+    "historial_compras": [
+      "P002",
+      "P005"
+    ]
+  },
+  {
+    "cliente_id": "006",
+    "nombre": "Matías Herrera",
+    "edad": 41,
+    "email": "matias.herrera@example.com",
+    "historial_compras": [
+      "P003",
+      "P004"
+    ]
+  },
+  {
+    "cliente_id": "007",
+    "nombre": "Francisca Silva",
+    "edad": 27,
+    "email": "francisca.silva@example.com",
+    "historial_compras": [
+      "P001",
+      "P005"
+    ]
+  },
+  {
+    "cliente_id": "008",
+    "nombre": "Sebastián Fuentes",
+    "edad": 36,
+    "email": "sebastian.fuentes@example.com",
+    "historial_compras": [
+      "P002",
+      "P003"
+    ]
+  },
+  {
+    "cliente_id": "009",
+    "nombre": "Javiera Contreras",
+    "edad": 31,
+    "email": "javiera.contreras@example.com",
+    "historial_compras": [
+      "P004",
+      "P005"
+    ]
+  },
+  {
+    "cliente_id": "010",
+    "nombre": "Tomás Navarro",
+    "edad": 43,
+    "email": "tomas.navarro@example.com",
+    "historial_compras": [
+      "P001",
+      "P002"
+    ]
+  }
+]
