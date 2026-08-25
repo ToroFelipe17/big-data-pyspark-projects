@@ -1,0 +1,112 @@
+{
+  "mongodb": {
+    "clientes_count": 96096,
+    "productos_count": 32951,
+    "indexes_clientes": [
+      "_id_",
+      "ux_clientes_cliente_id",
+      "ix_clientes_estado_ciudad"
+    ],
+    "indexes_productos": [
+      "_id_",
+      "ux_productos_producto_id",
+      "ix_productos_categoria_producto"
+    ],
+    "query_nReturned": 74,
+    "query_totalKeysExamined": 74,
+    "query_totalDocsExamined": 74,
+    "target_category": "agro_industry_and_commerce",
+    "sample": [
+      {
+        "categoria": "agro_industry_and_commerce",
+        "producto_id": "018ca97302e4293050cc41413194bb19"
+      },
+      {
+        "categoria": "agro_industry_and_commerce",
+        "producto_id": "026f43af35e7951067097527d5c31bcc"
+      },
+      {
+        "categoria": "agro_industry_and_commerce",
+        "producto_id": "07f01b6fcacc1b187a71e5074199db2d"
+      },
+      {
+        "categoria": "agro_industry_and_commerce",
+        "producto_id": "0a0adf0de1769b2970f3096d0b5abfb7"
+      },
+      {
+        "categoria": "agro_industry_and_commerce",
+        "producto_id": "0a27862bbf658a5b8cf655761bc5c72d"
+      }
+    ]
+  },
+  "cassandra": {
+    "periodo_consultado": "2017-01",
+    "periodo_rows": 955,
+    "cliente_consultado": "02f075dab3fb75daf0df033125b9f97c",
+    "cliente_rows": 2,
+    "sample_periodo": [
+      {
+        "periodo": "2017-01",
+        "fecha": "2017-01-31 00:00:00",
+        "estado_cliente": "AL",
+        "categoria": "telephony",
+        "pedido_id": "adf684f287283640cb375a2e8ada8c82",
+        "linea_pedido": 1,
+        "ingreso_brl": "147.210000000000007958078640513122081756591796875"
+      },
+      {
+        "periodo": "2017-01",
+        "fecha": "2017-01-31 00:00:00",
+        "estado_cliente": "AL",
+        "categoria": "telephony",
+        "pedido_id": "adf684f287283640cb375a2e8ada8c82",
+        "linea_pedido": 2,
+        "ingreso_brl": "147.210000000000007958078640513122081756591796875"
+      },
+      {
+        "periodo": "2017-01",
+        "fecha": "2017-01-31 00:00:00",
+        "estado_cliente": "BA",
+        "categoria": "furniture_decor",
+        "pedido_id": "4bdbe1f2d1b360c34d90175e10ec090b",
+        "linea_pedido": 1,
+        "ingreso_brl": "197.590000000000003410605131648480892181396484375"
+      },
+      {
+        "periodo": "2017-01",
+        "fecha": "2017-01-31 00:00:00",
+        "estado_cliente": "BA",
+        "categoria": "perfumery",
+        "pedido_id": "e76d6d6fbbef90b49c986259f44d2c20",
+        "linea_pedido": 1,
+        "ingreso_brl": "118.030000000000001136868377216160297393798828125"
+      },
+      {
+        "periodo": "2017-01",
+        "fecha": "2017-01-31 00:00:00",
+        "estado_cliente": "CE",
+        "categoria": "cool_stuff",
+        "pedido_id": "2d53b54fb747893711031caffe615f9c",
+        "linea_pedido": 1,
+        "ingreso_brl": "242.990000000000009094947017729282379150390625"
+      }
+    ],
+    "sample_cliente": [
+      {
+        "cliente_id": "02f075dab3fb75daf0df033125b9f97c",
+        "fecha": "2017-08-05 00:00:00",
+        "pedido_id": "175ba47aad2d017d2495c66b763a7df6",
+        "producto_id": "9defd1ffa1cecec71bc4a269ee97938d",
+        "ingreso_brl": "65"
+      },
+      {
+        "cliente_id": "02f075dab3fb75daf0df033125b9f97c",
+        "fecha": "2017-08-05 00:00:00",
+        "pedido_id": "175ba47aad2d017d2495c66b763a7df6",
+        "producto_id": "9defd1ffa1cecec71bc4a269ee97938d",
+        "ingreso_brl": "65"
+      }
+    ]
+  },
+  "allow_filtering_used": false
+}

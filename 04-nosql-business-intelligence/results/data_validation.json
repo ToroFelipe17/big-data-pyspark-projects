@@ -1,0 +1,101 @@
+{
+  "raw_counts": {
+    "olist_customers_dataset.csv": {
+      "rows": 99441,
+      "columns": 5
+    },
+    "olist_geolocation_dataset.csv": {
+      "rows": 1000163,
+      "columns": 5
+    },
+    "olist_order_items_dataset.csv": {
+      "rows": 112650,
+      "columns": 7
+    },
+    "olist_order_payments_dataset.csv": {
+      "rows": 103886,
+      "columns": 5
+    },
+    "olist_order_reviews_dataset.csv": {
+      "rows": 99224,
+      "columns": 7
+    },
+    "olist_orders_dataset.csv": {
+      "rows": 99441,
+      "columns": 8
+    },
+    "olist_products_dataset.csv": {
+      "rows": 32951,
+      "columns": 9
+    },
+    "olist_sellers_dataset.csv": {
+      "rows": 3095,
+      "columns": 4
+    },
+    "product_category_name_translation.csv": {
+      "rows": 71,
+      "columns": 2
+    }
+  },
+  "processed_counts": {
+    "fact_ventas": {
+      "rows": 112650,
+      "columns": 23
+    },
+    "dim_cliente": {
+      "rows": 96096,
+      "columns": 6
+    },
+    "dim_producto": {
+      "rows": 32951,
+      "columns": 11
+    },
+    "dim_fecha": {
+      "rows": 774,
+      "columns": 7
+    },
+    "dim_geografia": {
+      "rows": 14994,
+      "columns": 6
+    }
+  },
+  "uniqueness": {
+    "fact_order_line": 0,
+    "cliente_id": 0,
+    "producto_id": 0,
+    "fecha_clave": 0,
+    "geo_clave": 0
+  },
+  "foreign_keys": {
+    "fact_cliente_missing": 0,
+    "fact_producto_missing": 0,
+    "fact_fecha_missing": 0,
+    "fact_geo_missing": 0
+  },
+  "numeric_rules": {
+    "negative_amounts": {
+      "PrecoBRL": 0,
+      "FleteBRL": 0,
+      "IngresoProductoBRL": 0
+    },
+    "non_positive_units": 0
+  },
+  "temporal_rules": {
+    "invalid_dates": 0,
+    "min_date": "2016-09-04T00:00:00",
+    "max_date": "2018-09-03T00:00:00",
+    "future_dates": 0
+  },
+  "privacy": {
+    "contains_direct_personal_data": false,
+    "reason": "Olist exposes anonymized identifiers and location attributes; no email, name or phone columns were found.",
+    "candidate_columns": {
+      "raw_columns_with_email": [],
+      "raw_columns_with_name": [
+        "olist_products_dataset.csv:product_name_lenght"
+      ],
+      "raw_columns_with_phone": []
+    }
+  },
+  "all_checks_pass": true
+}

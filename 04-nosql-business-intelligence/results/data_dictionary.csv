@@ -1,0 +1,13 @@
+﻿tabla,campo,tipo,descripcion
+FactVentas,PedidoID,string,Identificador del pedido; grano: una línea de pedido
+FactVentas,ClienteID,string,Cliente único para análisis de recurrencia
+FactVentas,ProductoID,string,Producto vendido
+FactVentas,FechaClave,int,Relación con DimFecha
+FactVentas,IngresoProductoBRL,decimal,"Precio más flete de la línea, en BRL"
+FactVentas,Unidades,int,Una unidad por línea de pedido
+DimCliente,ClienteID,string,Clave de cliente único
+DimCliente,Estado,string,Estado brasileño del cliente
+DimProducto,ProductoID,string,Clave de producto
+DimProducto,Categoria,string,Categoría traducida al inglés cuando existe
+DimFecha,FechaClave,int,Clave calendario YYYYMMDD
+DimGeografia,Latitud/Longitud,decimal,Coordenadas promedio por prefijo postal; uso exploratorio

@@ -1,0 +1,7 @@
+{
+  "mongo_clientes": 96096,
+  "mongo_productos": 32951,
+  "cassandra_fact_rows": 112650,
+  "mongo_uri": "mongodb://127.0.0.1:27028",
+  "cassandra": "127.0.0.1:9043"
+}

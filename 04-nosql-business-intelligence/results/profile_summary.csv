@@ -1,0 +1,106 @@
+﻿table,rows,columns,column,dtype,null_count,null_rate,distinct_count,sample_values
+olist_orders_dataset.csv,99441,8,order_id,str,0,0.0,99441,e481f51cbdc54678b7cc49136f2d6af7 | 53cdb2fc8bc7dce0b6741e2150273451 | 47770eb9100c2d0c44946d9cf07ec65d
+olist_orders_dataset.csv,99441,8,customer_id,str,0,0.0,99441,9ef432eb6251297304e76186b10a928d | b0830fb4747a6c6d20dea0b8c802d7ef | 41ce2a54c0b03bf3443c3d931a367089
+olist_orders_dataset.csv,99441,8,order_status,str,0,0.0,8,delivered | delivered | delivered
+olist_orders_dataset.csv,99441,8,order_purchase_timestamp,datetime64[us],0,0.0,98875,2017-10-02 10:56:33 | 2018-07-24 20:41:37 | 2018-08-08 08:38:49
+olist_orders_dataset.csv,99441,8,order_approved_at,datetime64[us],160,0.001609,90733,2017-10-02 11:07:15 | 2018-07-26 03:24:27 | 2018-08-08 08:55:23
+olist_orders_dataset.csv,99441,8,order_delivered_carrier_date,str,1783,0.01793,81018,2017-10-04 19:55:00 | 2018-07-26 14:31:00 | 2018-08-08 13:50:00
+olist_orders_dataset.csv,99441,8,order_delivered_customer_date,datetime64[us],2965,0.029817,95664,2017-10-10 21:25:13 | 2018-08-07 15:27:45 | 2018-08-17 18:06:29
+olist_orders_dataset.csv,99441,8,order_estimated_delivery_date,datetime64[us],0,0.0,459,2017-10-18 | 2018-08-13 | 2018-09-04
+olist_customers_dataset.csv,99441,5,customer_id,str,0,0.0,99441,06b8999e2fba1a1fbc88172c00ba8bc7 | 18955e83d337fd6b2def6b18a428ac77 | 4e7b3e00288586ebd08712fdd0374a03
+olist_customers_dataset.csv,99441,5,customer_unique_id,str,0,0.0,96096,861eff4711a542e4b93843c6dd7febb0 | 290c77bc529b7ac935b93aa66c333dc3 | 060e732b5b29e8181a18229c7b0b2b5e
+olist_customers_dataset.csv,99441,5,customer_zip_code_prefix,int64,0,0.0,14994,14409 | 9790 | 1151
+olist_customers_dataset.csv,99441,5,customer_city,str,0,0.0,4119,franca | sao bernardo do campo | sao paulo
+olist_customers_dataset.csv,99441,5,customer_state,str,0,0.0,27,SP | SP | SP
+olist_order_items_dataset.csv,112650,7,order_id,str,0,0.0,98666,00010242fe8c5a6d1ba2dd792cb16214 | 00018f77f2f0320c557190d7a144bdd3 | 000229ec398224ef6ca0657da4fc703e
+olist_order_items_dataset.csv,112650,7,order_item_id,int64,0,0.0,21,1 | 1 | 1
+olist_order_items_dataset.csv,112650,7,product_id,str,0,0.0,32951,4244733e06e7ecb4970a6e2683c13e61 | e5f2d52b802189ee658865ca93d83a8f | c777355d18b72b67abbeef9df44fd0fd
+olist_order_items_dataset.csv,112650,7,seller_id,str,0,0.0,3095,48436dade18ac8b2bce089ec2a041202 | dd7ddc04e1b6c2c614352b383efe2d36 | 5b51032eddd242adc84c38acab88f23d
+olist_order_items_dataset.csv,112650,7,shipping_limit_date,str,0,0.0,93318,2017-09-19 09:45:35 | 2017-05-03 11:05:13 | 2018-01-18 14:48:30
+olist_order_items_dataset.csv,112650,7,price,float64,0,0.0,5968,58.9 | 239.9 | 199.0
+olist_order_items_dataset.csv,112650,7,freight_value,float64,0,0.0,6999,13.29 | 19.93 | 17.87
+olist_products_dataset.csv,32951,9,product_id,str,0,0.0,32951,1e9e8ef04dbcff4541ed26657ea517e5 | 3aa071139cb16b67ca9e5dea641aaa2f | 96bd76ec8810374ed1b65e291975717f
+olist_products_dataset.csv,32951,9,product_category_name,str,610,0.018512,73,perfumaria | artes | esporte_lazer
+olist_products_dataset.csv,32951,9,product_name_lenght,float64,610,0.018512,66,40.0 | 44.0 | 46.0
+olist_products_dataset.csv,32951,9,product_description_lenght,float64,610,0.018512,2960,287.0 | 276.0 | 250.0
+olist_products_dataset.csv,32951,9,product_photos_qty,float64,610,0.018512,19,1.0 | 1.0 | 1.0
+olist_products_dataset.csv,32951,9,product_weight_g,float64,2,6.1e-05,2204,225.0 | 1000.0 | 154.0
+olist_products_dataset.csv,32951,9,product_length_cm,float64,2,6.1e-05,99,16.0 | 30.0 | 18.0
+olist_products_dataset.csv,32951,9,product_height_cm,float64,2,6.1e-05,102,10.0 | 18.0 | 9.0
+olist_products_dataset.csv,32951,9,product_width_cm,float64,2,6.1e-05,95,14.0 | 20.0 | 15.0
+olist_order_payments_dataset.csv,103886,5,order_id,str,0,0.0,99440,b81ef226f3fe1789b1e8b2acac839d17 | a9810da82917af2d9aefd1278f1dcfa0 | 25e8ea4e93396b6fa0d3dd708e76c1bd
+olist_order_payments_dataset.csv,103886,5,payment_sequential,int64,0,0.0,29,1 | 1 | 1
+olist_order_payments_dataset.csv,103886,5,payment_type,str,0,0.0,5,credit_card | credit_card | credit_card
+olist_order_payments_dataset.csv,103886,5,payment_installments,int64,0,0.0,24,8 | 1 | 1
+olist_order_payments_dataset.csv,103886,5,payment_value,float64,0,0.0,29077,99.33 | 24.39 | 65.71
+olist_order_reviews_dataset.csv,99224,7,review_id,str,0,0.0,98410,7bc2406110b926393aa56f80a40eba40 | 80e641a11e56f04c1ad469d5645fdfde | 228ce5500dc1d8e020d8d1322874b6f0
+olist_order_reviews_dataset.csv,99224,7,order_id,str,0,0.0,98673,73fc7af87114b39712e6da79b0a377eb | a548910a1c6147796b98fdf73dbeba33 | f9e4b658b201a9f2ecdecbb34bed034b
+olist_order_reviews_dataset.csv,99224,7,review_score,int64,0,0.0,5,4 | 5 | 5
+olist_order_reviews_dataset.csv,99224,7,review_comment_title,str,87656,0.883415,4527,recomendo | Super recomendo | Não chegou meu produto
+olist_order_reviews_dataset.csv,99224,7,review_comment_message,str,58247,0.587025,36159,Recebi bem antes do prazo estipulado. | Parabéns lojas lannister adorei comprar pela Internet seguro e prático Parabéns a todos feliz Páscoa | aparelho eficiente. no site a marca do aparelho esta impresso como 3desinfector e ao chegar esta com outro nome...atualizar com a marca correta uma vez que é o mesmo aparelho
+olist_order_reviews_dataset.csv,99224,7,review_creation_date,str,0,0.0,636,2018-01-18 00:00:00 | 2018-03-10 00:00:00 | 2018-02-17 00:00:00
+olist_order_reviews_dataset.csv,99224,7,review_answer_timestamp,str,0,0.0,98248,2018-01-18 21:46:59 | 2018-03-11 03:05:13 | 2018-02-18 14:36:24
+olist_sellers_dataset.csv,3095,4,seller_id,str,0,0.0,3095,3442f8959a84dea7ee197c632cb2df15 | d1b65fc7debc3361ea86b5f14c68d2e2 | ce3ad9de960102d0677a81f5d0bb7b2d
+olist_sellers_dataset.csv,3095,4,seller_zip_code_prefix,int64,0,0.0,2246,13023 | 13844 | 20031
+olist_sellers_dataset.csv,3095,4,seller_city,str,0,0.0,611,campinas | mogi guacu | rio de janeiro
+olist_sellers_dataset.csv,3095,4,seller_state,str,0,0.0,23,SP | SP | RJ
+olist_geolocation_dataset.csv,1000163,5,geolocation_zip_code_prefix,int64,0,0.0,19015,1037 | 1046 | 1046
+olist_geolocation_dataset.csv,1000163,5,geolocation_lat,float64,0,0.0,717360,-23.54562128115268 | -23.54608112703553 | -23.54612896641469
+olist_geolocation_dataset.csv,1000163,5,geolocation_lng,float64,0,0.0,717613,-46.63929204800168 | -46.64482029837157 | -46.64295148361138
+olist_geolocation_dataset.csv,1000163,5,geolocation_city,str,0,0.0,8011,sao paulo | sao paulo | sao paulo
+olist_geolocation_dataset.csv,1000163,5,geolocation_state,str,0,0.0,27,SP | SP | SP
+product_category_name_translation.csv,71,2,product_category_name,str,0,0.0,71,beleza_saude | informatica_acessorios | automotivo
+product_category_name_translation.csv,71,2,product_category_name_english,str,0,0.0,71,health_beauty | computers_accessories | auto
+fact_ventas.csv,112650,23,PedidoID,str,0,0.0,98666,00010242fe8c5a6d1ba2dd792cb16214 | 00018f77f2f0320c557190d7a144bdd3 | 000229ec398224ef6ca0657da4fc703e
+fact_ventas.csv,112650,23,LineaPedido,int64,0,0.0,21,1 | 1 | 1
+fact_ventas.csv,112650,23,ClienteID,str,0,0.0,95420,871766c5855e863f6eccc05f988b23cb | eb28e67c4c0b83846050ddfb8a35d051 | 3818d81c6709e39d06b2738a8d3a2474
+fact_ventas.csv,112650,23,ProductoID,str,0,0.0,32951,4244733e06e7ecb4970a6e2683c13e61 | e5f2d52b802189ee658865ca93d83a8f | c777355d18b72b67abbeef9df44fd0fd
+fact_ventas.csv,112650,23,FechaClave,Int64,0,0.0,616,20170913 | 20170426 | 20180114
+fact_ventas.csv,112650,23,Fecha,string,0,0.0,616,2017-09-13 | 2017-04-26 | 2018-01-14
+fact_ventas.csv,112650,23,Periodo,str,0,0.0,24,2017-09 | 2017-04 | 2018-01
+fact_ventas.csv,112650,23,EstadoPedido,str,0,0.0,7,delivered | delivered | delivered
+fact_ventas.csv,112650,23,EstadoCliente,str,0,0.0,27,RJ | SP | MG
+fact_ventas.csv,112650,23,CiudadCliente,str,0,0.0,4110,campos dos goytacazes | santa fe do sul | para de minas
+fact_ventas.csv,112650,23,GeoClave,str,0,0.0,14976,28013-RJ | 15775-SP | 35661-MG
+fact_ventas.csv,112650,23,Categoria,str,0,0.0,74,cool_stuff | pet_shop | furniture_decor
+fact_ventas.csv,112650,23,PrecoBRL,float64,0,0.0,5968,58.9 | 239.9 | 199.0
+fact_ventas.csv,112650,23,FleteBRL,float64,0,0.0,6999,13.29 | 19.93 | 17.87
+fact_ventas.csv,112650,23,IngresoProductoBRL,float64,0,0.0,29149,72.19 | 259.83 | 216.87
+fact_ventas.csv,112650,23,Unidades,int64,0,0.0,1,1 | 1 | 1
+fact_ventas.csv,112650,23,payment_value_brl,float64,3,2.7e-05,27845,72.19 | 259.83 | 216.87
+fact_ventas.csv,112650,23,payment_installments,float64,3,2.7e-05,24,2.0 | 3.0 | 5.0
+fact_ventas.csv,112650,23,payment_types,str,3,2.7e-05,6,credit_card | credit_card | credit_card
+fact_ventas.csv,112650,23,review_score,float64,942,0.008362,11,5.0 | 4.0 | 5.0
+fact_ventas.csv,112650,23,review_count,float64,942,0.008362,3,1.0 | 1.0 | 1.0
+fact_ventas.csv,112650,23,shipping_limit_date,str,0,0.0,93318,2017-09-19 09:45:35 | 2017-05-03 11:05:13 | 2018-01-18 14:48:30
+fact_ventas.csv,112650,23,VendedorID,str,0,0.0,3095,48436dade18ac8b2bce089ec2a041202 | dd7ddc04e1b6c2c614352b383efe2d36 | 5b51032eddd242adc84c38acab88f23d
+dim_cliente.csv,96096,6,ClienteID,str,0,0.0,96096,861eff4711a542e4b93843c6dd7febb0 | 290c77bc529b7ac935b93aa66c333dc3 | 060e732b5b29e8181a18229c7b0b2b5e
+dim_cliente.csv,96096,6,ClientePedidoID,str,0,0.0,96096,06b8999e2fba1a1fbc88172c00ba8bc7 | 18955e83d337fd6b2def6b18a428ac77 | 4e7b3e00288586ebd08712fdd0374a03
+dim_cliente.csv,96096,6,CodigoPostalPrefix,int64,0,0.0,14982,14409 | 9790 | 1151
+dim_cliente.csv,96096,6,Ciudad,str,0,0.0,4118,franca | sao bernardo do campo | sao paulo
+dim_cliente.csv,96096,6,Estado,str,0,0.0,27,SP | SP | SP
+dim_cliente.csv,96096,6,ClienteClave,str,0,0.0,96096,861eff4711a542e4b93843c6dd7febb0 | 290c77bc529b7ac935b93aa66c333dc3 | 060e732b5b29e8181a18229c7b0b2b5e
+dim_producto.csv,32951,11,ProductoID,str,0,0.0,32951,1e9e8ef04dbcff4541ed26657ea517e5 | 3aa071139cb16b67ca9e5dea641aaa2f | 96bd76ec8810374ed1b65e291975717f
+dim_producto.csv,32951,11,CategoriaOriginal,str,610,0.018512,73,perfumaria | artes | esporte_lazer
+dim_producto.csv,32951,11,Categoria,str,0,0.0,74,perfumery | art | sports_leisure
+dim_producto.csv,32951,11,LargoNombre,float64,610,0.018512,66,40.0 | 44.0 | 46.0
+dim_producto.csv,32951,11,LargoDescripcion,float64,610,0.018512,2960,287.0 | 276.0 | 250.0
+dim_producto.csv,32951,11,CantidadFotos,float64,610,0.018512,19,1.0 | 1.0 | 1.0
+dim_producto.csv,32951,11,PesoGramos,float64,2,6.1e-05,2204,225.0 | 1000.0 | 154.0
+dim_producto.csv,32951,11,LargoCm,float64,2,6.1e-05,99,16.0 | 30.0 | 18.0
+dim_producto.csv,32951,11,AltoCm,float64,2,6.1e-05,102,10.0 | 18.0 | 9.0
+dim_producto.csv,32951,11,AnchoCm,float64,2,6.1e-05,95,14.0 | 20.0 | 15.0
+dim_producto.csv,32951,11,ProductoClave,str,0,0.0,32951,1e9e8ef04dbcff4541ed26657ea517e5 | 3aa071139cb16b67ca9e5dea641aaa2f | 96bd76ec8810374ed1b65e291975717f
+dim_fecha.csv,774,7,Fecha,datetime64[s],0,0.0,774,2016-09-04 | 2016-09-05 | 2016-09-06
+dim_fecha.csv,774,7,FechaClave,int64,0,0.0,774,20160904 | 20160905 | 20160906
+dim_fecha.csv,774,7,Año,int32,0,0.0,3,2016 | 2016 | 2016
+dim_fecha.csv,774,7,MesNumero,int32,0,0.0,12,9 | 9 | 9
+dim_fecha.csv,774,7,Mes,str,0,0.0,26,2016-09 | 2016-09 | 2016-09
+dim_fecha.csv,774,7,Trimestre,str,0,0.0,4,T3 | T3 | T3
+dim_fecha.csv,774,7,DiaSemana,str,0,0.0,7,Sunday | Monday | Tuesday
+dim_geografia.csv,14994,6,CodigoPostalPrefix,int64,0,0.0,14994,1003 | 1004 | 1005
+dim_geografia.csv,14994,6,Ciudad,str,0,0.0,4099,sao paulo | sao paulo | sao paulo
+dim_geografia.csv,14994,6,Estado,str,0,0.0,27,SP | SP | SP
+dim_geografia.csv,14994,6,GeoClave,str,0,0.0,14994,1003-SP | 1004-SP | 1005-SP
+dim_geografia.csv,14994,6,Latitud,float64,157,0.010471,14837,-23.54899372481316 | -23.549798842277006 | -23.549456199830747
+dim_geografia.csv,14994,6,Longitud,float64,157,0.010471,14837,-46.635731309975874 | -46.63475694378971 | -46.63673294803691

@@ -1,0 +1,14 @@
+{
+  "model": "star",
+  "fact_table": "fact_ventas",
+  "dimensions": ["dim_cliente", "dim_producto", "dim_fecha", "dim_geografia"],
+  "relationships": [
+    {"from": "dim_cliente[ClienteID]", "to": "fact_ventas[ClienteID]", "cardinality": "1:*", "cross_filter": "single"},
+    {"from": "dim_producto[ProductoID]", "to": "fact_ventas[ProductoID]", "cardinality": "1:*", "cross_filter": "single"},
+    {"from": "dim_fecha[FechaClave]", "to": "fact_ventas[FechaClave]", "cardinality": "1:*", "cross_filter": "single"},
+    {"from": "dim_geografia[GeoClave]", "to": "fact_ventas[GeoClave]", "cardinality": "1:*", "cross_filter": "single", "note": "Relación activa cargada en el modelo PBIX"}
+  ],
+  "currency": "BRL",
+  "grain": "una fila por línea de pedido",
+  "source_files": ["data/processed/fact_ventas.csv", "data/processed/dim_cliente.csv", "data/processed/dim_producto.csv", "data/processed/dim_fecha.csv", "data/processed/dim_geografia.csv"]
+}

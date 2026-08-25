@@ -1,0 +1,24 @@
+Ventas Totales = SUM ( fact_ventas[IngresoProductoBRL] )
+
+Pedidos = DISTINCTCOUNT ( fact_ventas[PedidoID] )
+
+Clientes Únicos = DISTINCTCOUNT ( fact_ventas[ClienteID] )
+
+Ticket Promedio = DIVIDE ( [Ventas Totales], [Pedidos] )
+
+Unidades Vendidas = SUM ( fact_ventas[Unidades] )
+
+Venta Promedio por Cliente = DIVIDE ( [Ventas Totales], [Clientes Únicos] )
+
+Ventas Mes Anterior =
+CALCULATE ( [Ventas Totales], DATEADD ( dim_fecha[Fecha], -1, MONTH ) )
+
+Variación % =
+DIVIDE ( [Ventas Totales] - [Ventas Mes Anterior], [Ventas Mes Anterior] )
+
+Clientes Activos =
+CALCULATE ( DISTINCTCOUNT ( fact_ventas[ClienteID] ), fact_ventas[Unidades] > 0 )
+
+Precio Promedio = AVERAGE ( fact_ventas[PrecoBRL] )
+
+Rating Promedio = AVERAGE ( fact_ventas[review_score] )

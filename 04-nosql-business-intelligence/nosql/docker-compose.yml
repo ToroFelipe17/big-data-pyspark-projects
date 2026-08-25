@@ -1,0 +1,34 @@
+services:
+  mongodb:
+    image: mongo:8.0
+    container_name: ecomtech-bi-nosql-mongodb
+    ports:
+      - "27028:27017"
+    volumes:
+      - ecomtech_bi_mongo_data:/data/db
+    healthcheck:
+      test: ["CMD-SHELL", "mongosh --quiet --eval 'db.runCommand({ ping: 1 }).ok' | grep 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+
+  cassandra:
+    image: cassandra:5.0.9
+    container_name: ecomtech-bi-nosql-cassandra
+    ports:
+      - "9043:9042"
+    volumes:
+      - ecomtech_bi_cassandra_data:/var/lib/cassandra
+    environment:
+      CASSANDRA_CLUSTER_NAME: ecomtech-bi-nosql
+      MAX_HEAP_SIZE: 1G
+      HEAP_NEWSIZE: 256M
+    healthcheck:
+      test: ["CMD-SHELL", "cqlsh -e 'SELECT release_version FROM system.local' 127.0.0.1 9042 >/dev/null 2>&1"]
+      interval: 15s
+      timeout: 10s
+      retries: 30
+
+volumes:
+  ecomtech_bi_mongo_data:
+  ecomtech_bi_cassandra_data:
